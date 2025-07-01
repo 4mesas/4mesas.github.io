@@ -11,7 +11,7 @@
   onMount(async () => {
     if ($memo[name] === undefined) {
       $memo[name] = {};
-      const data = (await csv($urls[name])).sort((a, b) => a['Nombre'].localeCompare(b['Nombre']));
+      const data = (await csv($urls[name]))//.sort((a, b) => a['Nombre'].localeCompare(b['Nombre']));
       $memo[name].data = data;
     }
     ready = true;

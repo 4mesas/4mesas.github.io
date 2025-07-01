@@ -1,11 +1,11 @@
 {
   "node_modules/@sveltejs/kit/src/runtime/client/start.js": {
-    "file": "_app/immutable/start-a8ab41a3.js",
+    "file": "_app/immutable/start-c267445e.js",
     "src": "node_modules/@sveltejs/kit/src/runtime/client/start.js",
     "isEntry": true,
     "imports": [
       "_index-956d9405.js",
-      "_singletons-94f02d46.js"
+      "_singletons-7d1ac183.js"
     ],
     "dynamicImports": [
       ".svelte-kit/generated/nodes/0.js",
@@ -28,12 +28,12 @@
     ]
   },
   "node_modules/@sveltejs/kit/src/runtime/components/error.svelte": {
-    "file": "_app/immutable/components/error.svelte-cb39e371.js",
+    "file": "_app/immutable/components/error.svelte-bbdd90aa.js",
     "src": "node_modules/@sveltejs/kit/src/runtime/components/error.svelte",
     "isEntry": true,
     "imports": [
       "_index-956d9405.js",
-      "_singletons-94f02d46.js"
+      "_singletons-7d1ac183.js"
     ]
   },
   "src/routes/+page.svelte": {
@@ -67,7 +67,7 @@
     ]
   },
   "src/routes/publicaciones/+page.svelte": {
-    "file": "_app/immutable/components/pages/publicaciones/_page.svelte-636c27bb.js",
+    "file": "_app/immutable/components/pages/publicaciones/_page.svelte-82fdaa35.js",
     "src": "src/routes/publicaciones/+page.svelte",
     "isEntry": true,
     "imports": [
@@ -84,8 +84,8 @@
       "__layout-8d2a742b.js"
     ]
   },
-  "_singletons-94f02d46.js": {
-    "file": "_app/immutable/chunks/singletons-94f02d46.js",
+  "_singletons-7d1ac183.js": {
+    "file": "_app/immutable/chunks/singletons-7d1ac183.js",
     "imports": [
       "_index-974b089e.js"
     ]
@@ -137,7 +137,7 @@
     ]
   },
   ".svelte-kit/generated/nodes/1.js": {
-    "file": "_app/immutable/chunks/1-ab608dad.js",
+    "file": "_app/immutable/chunks/1-c8d4752e.js",
     "src": ".svelte-kit/generated/nodes/1.js",
     "isDynamicEntry": true,
     "imports": [
@@ -169,12 +169,16 @@
     ]
   },
   ".svelte-kit/generated/nodes/5.js": {
-    "file": "_app/immutable/chunks/5-21da9913.js",
+    "file": "_app/immutable/chunks/5-a2e10743.js",
     "src": ".svelte-kit/generated/nodes/5.js",
     "isDynamicEntry": true,
     "imports": [
       "src/routes/publicaciones/+page.svelte"
     ]
+  },
+  "FullBlock.css": {
+    "file": "_app/immutable/assets/FullBlock-f7996486.css",
+    "src": "FullBlock.css"
   },
   "Gallery.css": {
     "file": "_app/immutable/assets/Gallery-a67937e5.css",
@@ -183,9 +187,5 @@
   "src/routes/+layout.css": {
     "file": "_app/immutable/assets/_layout-0b71a45c.css",
     "src": "src/routes/+layout.css"
-  },
-  "FullBlock.css": {
-    "file": "_app/immutable/assets/FullBlock-f7996486.css",
-    "src": "FullBlock.css"
   }
 }
